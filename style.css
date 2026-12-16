@@ -1,0 +1,528 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: auto;
+  background-color: #f6f5f4;
+}
+.sidebar-section {
+  width: 5%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: start;
+  background-color: #f7f5f3;
+  padding: 0.8rem;
+  border-right: 1px solid #e0e0e0;
+  position: fixed;
+}
+.sidebar-top-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  row-gap: 1rem;
+}
+.icons-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  row-gap: 1rem;
+  align-items: center;
+  padding: 0 0 1rem 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+.icon-container {
+  width: fit-content;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  padding: 0.5rem;
+  transition: ease;
+}
+.icon-container span {
+  color: #636261;
+  cursor: pointer;
+}
+.icon-container :hover {
+  width: fit-content;
+  height: fit-content;
+  border-radius: 100px;
+  background-color: #efecea;
+  padding: 0.5rem;
+}
+.icon-container :active {
+  background-color: #efecea;
+  color: #000;
+}
+.ai-icon-container {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.ai-icon-container img {
+  width: 24px;
+  height: 24px;
+}
+.sidebar-bottom-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  row-gap: 1rem;
+}
+.media-icon-container {
+  width: fit-content;
+  height: fit-content;
+}
+.media-icon-container :hover {
+  width: fit-content;
+  height: fit-content;
+  border-radius: 100px;
+  background-color: #efecea;
+  padding: 0.5rem;
+}
+.media-icon-container span {
+  color: #636261;
+  cursor: pointer;
+}
+
+.profile-picture-container {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 100px;
+}
+.profile-picture-container img {
+  width: 24px;
+  height: 24px;
+  border-radius: 100px;
+}
+.profile-picture-container :hover {
+  background-color: #efecea;
+}
+.main-content-section {
+  width: 95%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: start;
+  column-gap: 1rem;
+  padding-left: 4rem;
+}
+.main-content-left-container {
+  width: 45%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  row-gap: 1rem;
+  background-color: white;
+  border-right: 1px solid #e0e0e0;
+}
+.before-chat-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  row-gap: 1rem;
+  padding: 1rem;
+}
+.top-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: start;
+}
+.whattsapp-logo-container {
+  width: fit-container;
+  height: fit-container;
+}
+.whattsapp-logo-container h2 {
+  color: #22ac65;
+  font-weight: 700;
+}
+.menu-and-newchat-container {
+  width: fit-container;
+  height: fit-container;
+  display: flex;
+  flex-direction: row;
+  column-gap: 0.5rem;
+}
+.newchat-container {
+  width: fit-container;
+  height: fit-container;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 100px;
+  background-color: #22ac65;
+  padding: 0.5rem;
+  color: white;
+}
+.menu-container {
+  width: fit-container;
+  height: fit-container;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 100px;
+  padding: 0.5rem;
+}
+.search-and-filterchips-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  row-gap: 0.6rem;
+}
+.search-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+  padding: 0.7rem 1rem;
+  border-radius: 100px;
+  background-color: #f6f5f4;
+  column-gap: 1rem;
+  transition: border ease;
+}
+.search-container:hover {
+  border: 1px solid #ccc;
+}
+.search-container:focus-within {
+  border: 2px solid #22ac65;
+}
+.search-container span {
+  font-size: 20px;
+  color: #2e2e2e;
+}
+.search-container input {
+  width: 100%;
+  background-color: #f6f5f4;
+  border: none;
+  font-size: 0.9rem;
+}
+.search-container input:focus {
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+.filterchips-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: start;
+  column-gap: 0.5rem;
+}
+.chip {
+  width: fit-content;
+  height: fit-content;
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: start;
+  border: 1px solid #ccc;
+  padding: 0.5rem 0.75rem;
+  border-radius: 100px;
+  font-size: 0.9rem;
+  font-weight: 400;
+  background-color: white;
+}
+.chip:hover {
+  background-color: #f6f5f4;
+}
+.chip:focus {
+  background-color: #d1f9c6;
+}
+.chip span {
+  font-size: 18px;
+}
+.archive-container {
+  width: 95%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: start;
+  padding: 1rem 1rem;
+  margin: 0 0 0 1rem;
+  transition: ease;
+}
+.archive-container:hover {
+  background-color: #f6f5f4;
+  border-radius: 1rem;
+}
+.archieveicon-and-text-container {
+  width: fit-content;
+  height: fit-content;
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+  column-gap: 2rem;
+}
+.archieveicon-and-text-container span {
+  font-weight: 400;
+  color: #636261;
+}
+.archieve-number-container {
+  color: #636261;
+}
+.chats-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  padding: 0 1rem;
+}
+.chat-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+  padding: 1rem 0.75rem;
+  transition: ease;
+  column-gap: 1rem;
+}
+.chat-container:hover {
+  background-color: #f6f5f4;
+  border-radius: 1rem;
+}
+.avatar-container {
+  width: 55px;
+  height: 55px;
+  border-radius: 200px;
+  background-color: #f4ded1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #855538;
+  font-weight: 700;
+  border: 0.1px solid #f5c0a1;
+}
+.text-or-image {
+  font-size: 1.2rem;
+}
+.chat-info-container {
+  width: 95%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  row-gap: 0.5rem;
+}
+.chat-name-and-time-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: start;
+}
+.chat-name {
+  font-weight: 400;
+}
+.chat-time {
+  color: #636261;
+  font-size: 0.8rem;
+}
+.last-message-and-unreadcount-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: start;
+}
+.last-message {
+  color: #636261;
+  font-size: 0.8rem;
+}
+.unread-count {
+  background-color: #22ac65;
+  color: white;
+  padding: 0.2rem 0.5rem;
+  border-radius: 100px;
+  font-size: 0.75rem;
+}
+.habeeby-avatar-container {
+  width: 55px;
+  height: 55px;
+  border-radius: 200px;
+  background-color: #e8e0ff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #5e47de;
+  font-weight: 700;
+  border: 0.1px solid #c6b3fd;
+}
+.main-content-right-container {
+  width: 50%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  row-gap: 1.5rem;
+  position: fixed;
+  right: 0;
+  top: 0;
+  bottom: 0;
+}
+.voice-and-video-container {
+  width: 55%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem 1rem 1rem 1rem;
+  background-color: white;
+  margin: 3rem 0 0 0;
+  border-radius: 1rem;
+  row-gap: 2.5rem;
+}
+.screen-image-container {
+  width: 150px;
+  height: 100px;
+}
+.screen-image-container img {
+  width: 150px;
+  height: 100px;
+}
+.text-and-call-to-action-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  row-gap: 1.5rem;
+}
+.text-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  row-gap: 0.5rem;
+}
+.text-container h3 {
+  font-weight: 400;
+  text-align: center;
+}
+.text-container p {
+  color: #636261;
+  font-size: 0.9rem;
+  text-align: center;
+}
+.call-to-action-container {
+  width: fit-content;
+  height: fit-content;
+}
+.call-to-action-container button {
+  width: fit-content;
+  height: fit-content;
+  padding: 0.5rem 1rem;
+  border-radius: 100px;
+  background-color: #d9fdd3;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  color: #06954b;
+}
+.choice-chips-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: start;
+  column-gap: 1rem;
+}
+.chip-container {
+  width: fit-content;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  row-gap: 0.5rem;
+}
+.chip-icon-container {
+  width: fit-content;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #efecea;
+  padding: 0.8rem 1rem;
+  border-radius: 100px;
+}
+.chip-icon-container:hover {
+  background-color: #cac5c1;
+}
+.chip-icon-container span {
+  font-size: 24px;
+}
+.chip-container p {
+  font-size: 0.8rem;
+}
+.chip-image-container {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #efecea;
+  padding: 0.8rem 1rem;
+  border-radius: 100px;
+}
+.chip-image-container:hover {
+  background-color: #cac5c1;
+}
+.chip-image-container img {
+  width: 24px;
+  height: 24px;
+}
